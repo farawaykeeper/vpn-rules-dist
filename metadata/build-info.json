@@ -1,22 +1,22 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-11-19T11:46:18Z",
-  "source_commit": "28b23ae9f6de44e996b53781ae91bb6d28ec0746",
+  "generated_at_utc": "2026-11-19T22:06:10Z",
+  "source_commit": "8ba937fd7b59734dabb4864f5e055c3f31122c16",
   "routes": {
     "eu_only": {
-      "domains": 75,
-      "ip_cidrs": 3,
-      "groups": 8
+      "domains": 94,
+      "ip_cidrs": 15,
+      "groups": 11
     },
     "tr_only": {
-      "domains": 2,
+      "domains": 0,
       "ip_cidrs": 0,
       "groups": 0
     },
     "auto_vps": {
-      "domains": 17,
-      "ip_cidrs": 12,
-      "groups": 3
+      "domains": 0,
+      "ip_cidrs": 0,
+      "groups": 0
     }
   }
 }

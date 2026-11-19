@@ -1,11 +1,4 @@
 {
   "version": 3,
-  "rules": [
-    {
-      "domain_suffix": [
-        "microsoft.com",
-        "qobuz.com"
-      ]
-    }
-  ]
+  "rules": []
 }

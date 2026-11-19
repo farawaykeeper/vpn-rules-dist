@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-11-19T11:46:18Z",
-  "source_commit": "28b23ae9f6de44e996b53781ae91bb6d28ec0746",
+  "generated_at_utc": "2026-11-19T22:06:10Z",
+  "source_commit": "8ba937fd7b59734dabb4864f5e055c3f31122c16",
   "match_logic": {
     "domains": "domain_suffix",
     "ip_cidrs": "ip_cidr"
@@ -9,8 +9,8 @@
   "routes": {
     "eu_only": {
       "artifact_slug": "eu-only",
-      "domain_count": 75,
-      "ip_cidr_count": 3,
+      "domain_count": 94,
+      "ip_cidr_count": 15,
       "groups": {
         "apple-ai": {
           "domains": [
@@ -35,6 +35,14 @@
           ],
           "ip_cidrs": []
         },
+        "github": {
+          "domains": [
+            "github.com",
+            "githubassets.com",
+            "githubusercontent.com"
+          ],
+          "ip_cidrs": []
+        },
         "google": {
           "domains": [
             "doubleclick.net",
@@ -51,6 +59,14 @@
         "icloud-s3": {
           "domains": [
             "s3.dualstack.eu-west-1.amazonaws.com"
+          ],
+          "ip_cidrs": []
+        },
+        "linkedin": {
+          "domains": [
+            "licdn.com",
+            "linkedin.com",
+            "lnkdns.net"
           ],
           "ip_cidrs": []
         },
@@ -87,6 +103,26 @@
           ],
           "ip_cidrs": []
         },
+        "telegram": {
+          "domains": [
+            "t.me",
+            "telegram.org"
+          ],
+          "ip_cidrs": [
+            "149.154.160.0/20",
+            "16.170.124.74/32",
+            "185.76.151.0/24",
+            "194.221.250.0/24",
+            "91.105.192.0/23",
+            "91.108.12.0/22",
+            "91.108.16.0/22",
+            "91.108.20.0/22",
+            "91.108.4.0/22",
+            "91.108.56.0/22",
+            "91.108.8.0/22",
+            "95.161.64.0/20"
+          ]
+        },
         "todoist": {
           "domains": [
             "todoist.com",
@@ -111,14 +147,21 @@
         }
       },
       "ungrouped_domains": [
+        "aliceandolivia.com",
         "amnezia.org",
         "api.moonshot.ai",
         "bosch-home.co.uk",
+        "cloudflare-ech.com",
+        "digitalocean.com",
+        "hetzner.com",
         "home-connect.com",
         "kimi.ai",
         "kimi.com",
+        "kino.watch",
         "lge.com",
         "lgemembers.com",
+        "linode.com",
+        "microsoft.com",
         "moonshot.ai",
         "nomadgoods.com",
         "notion.com",
@@ -128,8 +171,12 @@
         "nousresearch.com",
         "onlyfans.com",
         "openrouter.ai",
+        "qobuz.com",
+        "rutracker.org",
+        "rutracker.wiki",
         "singlekey-id.com",
         "sixsenses.com",
+        "speedtest.net",
         "tavily.com",
         "vps.tc",
         "whitelabelservices.us"
@@ -138,68 +185,18 @@
     },
     "tr_only": {
       "artifact_slug": "tr-only",
-      "domain_count": 2,
+      "domain_count": 0,
       "ip_cidr_count": 0,
       "groups": {},
-      "ungrouped_domains": [
-        "microsoft.com",
-        "qobuz.com"
-      ],
+      "ungrouped_domains": [],
       "ungrouped_ip_cidrs": []
     },
     "auto_vps": {
       "artifact_slug": "auto-vps",
-      "domain_count": 17,
-      "ip_cidr_count": 12,
-      "groups": {
-        "github": {
-          "domains": [
-            "github.com",
-            "githubassets.com",
-            "githubusercontent.com"
-          ],
-          "ip_cidrs": []
-        },
-        "linkedin": {
-          "domains": [
-            "licdn.com",
-            "linkedin.com",
-            "lnkdns.net"
-          ],
-          "ip_cidrs": []
-        },
-        "telegram": {
-          "domains": [
-            "t.me",
-            "telegram.org"
-          ],
-          "ip_cidrs": [
-            "149.154.160.0/20",
-            "16.170.124.74/32",
-            "185.76.151.0/24",
-            "194.221.250.0/24",
-            "91.105.192.0/23",
-            "91.108.12.0/22",
-            "91.108.16.0/22",
-            "91.108.20.0/22",
-            "91.108.4.0/22",
-            "91.108.56.0/22",
-            "91.108.8.0/22",
-            "95.161.64.0/20"
-          ]
-        }
-      },
-      "ungrouped_domains": [
-        "aliceandolivia.com",
-        "cloudflare-ech.com",
-        "digitalocean.com",
-        "hetzner.com",
-        "kino.watch",
-        "linode.com",
-        "rutracker.org",
-        "rutracker.wiki",
-        "speedtest.net"
-      ],
+      "domain_count": 0,
+      "ip_cidr_count": 0,
+      "groups": {},
+      "ungrouped_domains": [],
       "ungrouped_ip_cidrs": []
     }
   }
