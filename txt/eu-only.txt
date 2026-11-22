@@ -16,6 +16,7 @@
 aliceandolivia.com
 amnezia.org
 anthropic.com
+aod.itunes.apple.com
 api.moonshot.ai
 apple-relay.apple.com
 apple-relay.cloudflare.com
@@ -68,6 +69,7 @@ linode.com
 lnkdns.net
 microsoft.com
 moonshot.ai
+mvod.itunes.apple.com
 nomadgoods.com
 notion.com
 notion.site

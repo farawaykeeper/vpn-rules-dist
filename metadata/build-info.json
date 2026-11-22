@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-11-19T22:06:10Z",
-  "source_commit": "8ba937fd7b59734dabb4864f5e055c3f31122c16",
+  "generated_at_utc": "2026-11-22T20:54:53Z",
+  "source_commit": "ccaccb46c8f82ec84106b7643833a5ad5d77ad83",
   "routes": {
     "eu_only": {
-      "domains": 94,
+      "domains": 96,
       "ip_cidrs": 15,
       "groups": 11
     },

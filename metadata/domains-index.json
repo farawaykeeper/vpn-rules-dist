@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-11-19T22:06:10Z",
-  "source_commit": "8ba937fd7b59734dabb4864f5e055c3f31122c16",
+  "generated_at_utc": "2026-11-22T20:54:53Z",
+  "source_commit": "ccaccb46c8f82ec84106b7643833a5ad5d77ad83",
   "match_logic": {
     "domains": "domain_suffix",
     "ip_cidrs": "ip_cidr"
@@ -9,7 +9,7 @@
   "routes": {
     "eu_only": {
       "artifact_slug": "eu-only",
-      "domain_count": 94,
+      "domain_count": 96,
       "ip_cidr_count": 15,
       "groups": {
         "apple-ai": {
@@ -149,6 +149,7 @@
       "ungrouped_domains": [
         "aliceandolivia.com",
         "amnezia.org",
+        "aod.itunes.apple.com",
         "api.moonshot.ai",
         "bosch-home.co.uk",
         "cloudflare-ech.com",
@@ -163,6 +164,7 @@
         "linode.com",
         "microsoft.com",
         "moonshot.ai",
+        "mvod.itunes.apple.com",
         "nomadgoods.com",
         "notion.com",
         "notion.site",
