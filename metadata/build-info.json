@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-06T20:31:47Z",
-  "source_commit": "62c4bf365af88cb1d7a9449fa6a0f5be03eef0bb",
+  "generated_at_utc": "2026-12-06T21:51:24Z",
+  "source_commit": "fa4cc6b494b88a355454b8afc769c984772e1279",
   "routes": {
     "eu_only": {
       "domains": 96,

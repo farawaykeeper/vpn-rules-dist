@@ -10,7 +10,7 @@
 - `rulesets/tr-only.json`
 - `rulesets/auto-vps.json`
 - `rulesets/no-quic.json` — адреса для отказа UDP/443 на Flint
-- `rulesets/zone-r.json` и `rulesets/zone-s.json` — доменные наборы для пилота R/E/S
+- `rulesets/zone-r.json` и `rulesets/zone-s.json` — домены и IP/CIDR для маршрутизации пилота R/E/S
 - `txt/eu-only.txt`
 - `txt/tr-only.txt`
 - `txt/auto-vps.txt`
