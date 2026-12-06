@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-11-22T20:54:53Z",
-  "source_commit": "ccaccb46c8f82ec84106b7643833a5ad5d77ad83",
+  "generated_at_utc": "2026-12-06T20:31:47Z",
+  "source_commit": "62c4bf365af88cb1d7a9449fa6a0f5be03eef0bb",
   "match_logic": {
     "domains": "domain_suffix",
     "ip_cidrs": "ip_cidr"

@@ -10,10 +10,12 @@
 - `rulesets/tr-only.json`
 - `rulesets/auto-vps.json`
 - `rulesets/no-quic.json` — адреса для отказа UDP/443 на Flint
+- `rulesets/zone-r.json` и `rulesets/zone-s.json` — доменные наборы для пилота R/E/S
 - `txt/eu-only.txt`
 - `txt/tr-only.txt`
 - `txt/auto-vps.txt`
 - `txt/no-quic.txt`
+- `txt/zone-r.txt` и `txt/zone-s.txt`
 - `metadata/build-info.json`
 - `metadata/domains-index.json`
 - `examples/sing-box-remote-ruleset-snippet.json`
