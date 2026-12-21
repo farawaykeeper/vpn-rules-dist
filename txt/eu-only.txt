@@ -87,6 +87,7 @@ rutracker.org
 rutracker.wiki
 s3.dualstack.eu-west-1.amazonaws.com
 sentry.io
+sequoia.apple.com
 setup.workos.com
 singlekey-id.com
 sixsenses.com
