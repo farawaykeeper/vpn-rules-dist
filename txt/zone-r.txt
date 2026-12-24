@@ -5,4 +5,5 @@ ru
 smtp.gmail.com
 smtp.mail.me.com
 smtp.mail.me.com.akadns.net
+st-smtp.mail.me.com.akadns.net
 xn--p1ai
