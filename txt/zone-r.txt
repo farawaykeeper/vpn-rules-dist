@@ -1,2 +1,6 @@
+imap.gmail.com
+imap.mail.me.com
 ru
+smtp.gmail.com
+smtp.mail.me.com
 xn--p1ai
